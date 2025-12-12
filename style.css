@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen-game{
+    width: 700px;
+    height: 900px;
+
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 10px;
+
+    background-image: url("./src/imgs/clouds-background.png");
+    background-size: 700px;
+}
+
+.top-elements{
+    display: flex;
+
+}
+
+.prize-section{
+    width: 400px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 10px 10px;
+    padding-left: 10px;
+
+    border-radius: 10px;
+
+    background-color: rgba(17, 17, 17, 0.233) ;
+
+
+}
+
+.prize-section img{
+    width: 40px;
+}
+
+.progress-bar{
+    width: 320px;
+    height: 15px;
+    background-color: #FFF;
+    border-radius: 15px;
+}
+
+.progress{
+    width: 20px;
+    height: 15px;
+    background-color: red;
+    border-radius: 15px;
+}
+
+.points-section{
+    margin-left: 80px;
+
+    width: 200px;
+    height: 100px;
+
+    border-radius: 0px 0px 0px 15px;
+    border: 2px solid #FFF;
+    background-color: #ED3B3B;
+
+    color: #FFF;
+    font-family: 'roboto';
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.3rem;
+
+}
+
+.heart-points{
+    display: flex;
+    flex-direction: row;
+}
+
+.points-section-store img{
+    width: 30px;
+    height: 30px;
+}
+
+.points-section-store{
+    margin-left: 350px;
+    padding-top: 10px;
+
+    width: 350px;
+    height: 900px;
+
+    border-radius: 0px 0px 0px 15px;
+    border: 2px solid #FFF;
+    background-color: #ed3b3bef;
+
+    color: #FFF;
+    font-family: 'roboto';
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 1.3rem;
+
+    position: absolute;
+
+}
+
+.points-per-second{
+    font-size: .7rem;
+    margin-left: 25px;
+}
+
+.namoro-store{
+    display: flex;
+
+}
+
+.namoro-store-image{
+    width: 100px;
+}
+
+.main-heart{
+    width: 600px;
+    margin-left: 30px;
+    margin-top: 50px;
+}
+
+.bottom-bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    /* margin-top: 46px; */
+    width: 100%;
+    background-color: #E6273A;
+    height: 100px;
+    margin-top: auto;
+
+}
+.bottom-bar img{
+    width: 70px;
+    height: 70px;
+}
+
